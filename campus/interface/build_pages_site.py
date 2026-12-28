@@ -4,15 +4,16 @@ No CDN, no remote GLB fetch, no external build output dependencies.
 The source of truth is the exact HTML that passed offline Chromium QA.
 """
 from __future__ import annotations
-import hashlib
+from shutil import copyfile
+from package_exterior import PACKAGE, LEGACY, DIST, sha256
 import json
 import os
-from pathlib import Path
 
-ROOT=Path(__file__).resolve().parents[2]
-BUNDLE=ROOT/"dist"/"BNBU_Campus_Full_v89"
-OFFLINE=BUNDLE/"双击查看_校园3D.html"
-PAGES=ROOT/"dist"/"pages-site"
+
+OFFLINE = LEGACY
+BUNDLE = OFFLINE.parent
+PAGES = DIST / "pages-site"
+PUBLIC = ("index.html", "research.html", "credits.html", "outdoor_osm.json", "materials.json", "campus.json")
 PROJECT_URL="https://starright00631-dev.github.io/bird/"
 
 def _redirect(target,source):
@@ -41,7 +42,14 @@ def build():
     assert b'cdn.jsdelivr' not in source and b'unpkg.com' not in source
     assert b'window.__BNBU_VERSION__' in source
     PAGES.mkdir(parents=True,exist_ok=True)
-    (PAGES/"index.html").write_bytes(source)
+    release=json.loads((PACKAGE / "manifest.json").read_bytes())
+    assert release["files"]["research.html"] == sha256(OFFLINE)
+    index=(PACKAGE/"index.html").read_bytes()
+    for key in ("exterior","campus","views"):
+        assert ('id="asset-'+key+'"').encode() in index, key
+    for file in PUBLIC:
+        assert sha256(PACKAGE / file) == release["files"][file], f"Rebuild the release before staging {file}"
+        copyfile(PACKAGE / file, PAGES / file)
     (PAGES/"campus").mkdir(parents=True,exist_ok=True)
     for path,target in [
         ("campus/viewer.html","../index.html"),
@@ -56,17 +64,23 @@ def build():
     (PAGES/".nojekyll").write_text("",encoding="utf-8")
     manifest=json.loads((BUNDLE/"manifest.json").read_text(encoding="utf-8"))
     info={
-        "project":"BNBU campus model","version":"v89",
-        "viewer":"standalone zero-CDN model",
-        "model_mesh_count":manifest.get("mesh_count"),"gis_features":manifest.get("GIS_feature_count"),
-        "source_offline_html_sha256":hashlib.sha256(source).hexdigest(),
-        "site_index_html_sha256":hashlib.sha256((PAGES/"index.html").read_bytes()).hexdigest(),
+        "project":"BNBU campus model","version":release["version"],
+        "viewer":"Offline 3D exterior and patrol records",
+        "model":release["model"], "coverage":release["coverage"],
+        "research":{"path":"research.html","version":"v89","model_mesh_count":manifest["mesh_count"],
+            "gis_features":manifest["GIS_feature_count"],"sha256":sha256(PAGES/"research.html")},
+        "source_offline_html_sha256":release["files"]["index.html"],
+        "site_index_html_sha256":sha256(PAGES/"index.html"),
         "source_commit":os.environ.get("GITHUB_SHA","local"),
         "legacy_routes":["campus/viewer.html","campus/index.html","viewer.html"],
         "url":PROJECT_URL
     }
     assert info["source_offline_html_sha256"]==info["site_index_html_sha256"]
     (PAGES/"site-status.json").write_text(json.dumps(info,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    allowed={*PUBLIC,*info["legacy_routes"],".nojekyll","404.html","site-status.json"}
+    for p in PAGES.rglob("*"):
+        if p.is_symlink() or (p.is_file() and p.relative_to(PAGES).as_posix() not in allowed):
+            raise ValueError(f"Unexpected file in the publish directory: {p}")
     return info
 
 if __name__=="__main__":

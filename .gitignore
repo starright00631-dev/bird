@@ -10,3 +10,15 @@ campus/interface/dist/
 data/derived/uvic/
 results/uvic_observed_rate_baseline.json
 data/derived/ubc/
+
+# Generated campus releases, private working references and field exports
+/.work/
+/dist/
+/campus/generated/
+/campus/unpacked/
+/campus/assets/*.glb
+/campus/assets/*.gpkg
+/campus/assets/*.kml
+/campus/assets/*.geojson
+/BNBU-visits-*.json
+/fieldwork/

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#143c56">
+<meta name="description" content="Explore the BNBU campus in 3D and record field visits offline.">
+<title>BNBU Campus · 校园实景重建</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23155387' d='M0 6Q17 7 25 22Q26 10 40 4L25 35Z'/%3E%3C/svg%3E">
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<main id="app">
+  <canvas id="world" tabindex="0" aria-label="BNBU campus, interactive 3D"></canvas>
+  <div id="markers"></div>
+  <div id="hud" hidden>
+    <header>
+      <div id="find" class="paper">
+        <button id="brand" data-en="Reset to the lake" data-zh="返回湖畔"></button>
+        <div class="searchbox">
+          <span data-icon="search"></span>
+          <input id="query" type="search" spellcheck="false" autocomplete="off"
+            role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="matches">
+          <button id="clearSearch" data-en="Close search" data-zh="关闭搜索" data-icon="close" hidden></button>
+          <kbd id="keyhint">/</kbd>
+        </div>
+      </div>
+      <div class="tools paper">
+        <button id="notes" data-en="Field notes" data-zh="巡查记录"><span data-icon="note"></span><span class="tooltext" data-text="Field notes|巡查记录"></span><span id="counter" hidden></span></button>
+        <button id="options" data-en="Light and layers" data-zh="光线和图层" data-icon="sun"></button>
+        <button id="lang" aria-label="中文">中</button>
+        <button id="help" data-en="Help and sources" data-zh="操作与资料" data-icon="help"></button>
+      </div>
+    </header>
+    <section id="matches" role="listbox" class="paper drawer" hidden></section>
+    <aside id="details" class="paper drawer" hidden></aside>
+    <aside id="overlay" class="paper drawer" hidden></aside>
+    <aside class="paper float" id="popover" hidden></aside>
+    <div class="rail">
+      <button id="north" class="paper" data-en="Face north" data-zh="面朝北方">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><text x="22" y="11" font-size="10" text-anchor="middle" fill="currentColor" font-weight="700">N</text><path d="M22 13 29 34 22 30Z" fill="#c44941"/><path d="M22 13 22 30 15 34Z" fill="#224765"/></svg>
+      </button>
+      <div class="paper switches">
+        <button id="lens" aria-pressed="false" data-en="360° · Look and zoom from here" data-zh="360° · 原地观察与缩放">360°</button>
+        <button id="plus" data-en="Zoom in" data-zh="放大" data-icon="plus"></button>
+        <button id="minus" data-en="Zoom out" data-zh="缩小" data-icon="minus"></button>
+      </div>
+      <div class="paper switches">
+        <button id="compare" data-en="Compare with photos" data-zh="对比实景照片" data-icon="compare"></button>
+        <button id="walk" data-en="Walk" data-zh="步行" data-icon="walk"></button>
+        <button id="all" data-en="View both phases" data-zh="校园全览" data-icon="map"></button>
+        <button id="fit" data-en="Full screen" data-zh="全屏" data-icon="expand"></button>
+      </div>
+    </div>
+    <div id="joystick" hidden aria-hidden="true"><div></div></div>
+    <section id="locator" class="paper">
+      <button id="growMap" data-icon="expand" data-en="Expand map" data-zh="展开地图"></button>
+      <canvas id="map" tabindex="0" aria-label="Campus map"></canvas>
+      <div id="mapKey" hidden></div>
+    </section>
+    <div id="attribution"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+    <nav id="switcher" class="paper">
+      <button data-icon="prev" id="previous" data-en="Previous view" data-zh="上一个视角"></button>
+      <button id="choose" aria-expanded="false" aria-controls="stations"><span data-icon="gallery"></span><span id="station"></span><span data-icon="up"></span></button>
+      <button data-icon="next" id="next" data-en="Next view" data-zh="下一个视角"></button>
+    </nav>
+    <section id="stations" class="paper float" hidden></section>
+    <div id="walkingHelp" class="hint" hidden></div>
+    <div id="pinGuide" class="hint" hidden></div>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+  </div>
+  <section id="compareSheet" hidden data-en="Photo comparison" data-zh="实景对比">
+    <div class="compare-top">
+      <div class="compare-title"><span data-icon="compare"></span><span data-text="Photo comparison|实景对比"></span></div>
+      <div class="compare-tools">
+        <button id="loadPhoto" data-en="Open a photo from this device" data-zh="从设备打开照片"><span data-icon="import"></span><span data-text="My photo|我的照片"></span></button>
+        <input type="file" id="photoFile" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" hidden>
+        <button id="snapshot" data-en="Save the 3D view as PNG" data-zh="保存三维视图为 PNG"><span data-icon="camera"></span><span data-text="Save 3D view|保存三维视图"></span></button>
+        <button id="exitCompare" data-icon="close" data-en="Close comparison" data-zh="退出实景对比"></button>
+      </div>
+    </div>
+    <div id="compareSpace">
+      <div id="matchView">
+        <img id="matchPhoto" alt="" draggable="false">
+        <span id="leftCaption" data-text="Photo|照片"></span><span id="rightCaption">3D</span>
+        <div role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"
+             id="wipe" data-en="Photo coverage" data-zh="照片显示比例"><span><i data-icon="prev"></i><i data-icon="next"></i></span></div>
+      </div>
+    </div>
+    <div class="compare-bottom">
+      <div class="compare-line">
+        <div class="choose-photo">
+          <select id="reference" data-en="Choose a photograph" data-zh="选择照片"></select>
+        </div>
+        <div class="match-tools">
+          <label><span data-text="Lens|视野"></span>
+             <input type="range" min="3" max="105" step=".1" id="matchFov" data-en="Vertical field of view" data-zh="垂直视角">
+          </label>
+          <output for="matchFov" id="lensValue"></output>
+          <button id="resetMatch" data-en="Reset alignment" data-zh="恢复初始视角" data-text="Reset|重置"></button>
+        </div>
+      </div>
+      <div class="compare-line credit"><span id="matchCredit"></span><span id="matchTip"></span>
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+      <div id="matchError" role="status" hidden></div>
+    </div>
+  </section>
+  <div id="splash">
+    <div id="splashText"><div class="title">BNBU</div>
+    <p id="loading">Opening the campus…</p><div class="line"><i></i></div></div>
+    <noscript>Enable JavaScript to open the campus viewer.</noscript>
+  </div>
+</main>
+<!--__ASSETS__-->
+<script>/*__BUNDLE__*/</script>
+</body>
+</html>

@@ -1,0 +1,875 @@
+{
+  "waterfront": {
+    "en": "LRC and T4",
+    "zh": "图书馆与 T4",
+    "source": "commonsLake",
+    "file": "waterfront.jpg",
+    "author": "Hao Tian22",
+    "title": "UIC 1st phrase campus, LRC & T4, 2023.jpg",
+    "date": "2024-01-09",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/UIC_1st_phrase_campus%2C_LRC_%26_T4%2C_2023.jpg/1280px-UIC_1st_phrase_campus%2C_LRC_%26_T4%2C_2023.jpg",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "c4131d8a2d0d2113b55cb267d91bfe346e03c7cfd47c263317486b9a52b126fc",
+    "start": [
+      176.0,
+      -133.0,
+      6.21,
+      0.65,
+      0.23,
+      563.0
+    ],
+    "prior": [
+      2.0,
+      1.0,
+      4.0,
+      12,
+      12,
+      0.048
+    ],
+    "view": [
+      175.358,
+      -142.66,
+      6.247,
+      219.684,
+      -82.161,
+      25.21,
+      52.179
+    ],
+    "anchors": [
+      [
+        [
+          184.33,
+          -90.82,
+          23.85
+        ],
+        [
+          84,
+          241
+        ],
+        "Library corner"
+      ],
+      [
+        [
+          183.73,
+          -89.47,
+          10.72
+        ],
+        [
+          57,
+          365
+        ],
+        "Lower frame"
+      ],
+      [
+        [
+          199.98,
+          -51.06,
+          23.85
+        ],
+        [
+          140,
+          324
+        ],
+        "Upper roof"
+      ],
+      [
+        [
+          210.68,
+          -55.24,
+          5.14
+        ],
+        [
+          267,
+          454
+        ],
+        "Balcony"
+      ],
+      [
+        [
+          210.68,
+          -55.24,
+          0.18
+        ],
+        [
+          259,
+          507
+        ],
+        "Balcony base"
+      ],
+      [
+        [
+          229.1,
+          -40.85,
+          23.26
+        ],
+        [
+          299,
+          341
+        ],
+        "Tower left"
+      ],
+      [
+        [
+          238.67,
+          -48.96,
+          23.26
+        ],
+        [
+          364,
+          341
+        ],
+        "Tower right"
+      ],
+      [
+        [
+          238.67,
+          -48.96,
+          6.32
+        ],
+        [
+          363,
+          429
+        ],
+        "Tower base"
+      ],
+      [
+        [
+          239.65,
+          -47.49,
+          0.3
+        ],
+        [
+          360,
+          471
+        ],
+        "Tower apron"
+      ],
+      [
+        [
+          271.76,
+          -64.91,
+          4.5
+        ],
+        [
+          536,
+          445
+        ],
+        "Stone"
+      ],
+      [
+        [
+          185.93,
+          -100.53,
+          1.08
+        ],
+        [
+          191,
+          519
+        ],
+        "Paving left"
+      ],
+      [
+        [
+          209.77,
+          -119.24,
+          1.08
+        ],
+        [
+          607,
+          519
+        ],
+        "Paving right"
+      ]
+    ]
+  },
+  "island": {
+    "en": "T4 from the island",
+    "zh": "湖心岛看 T4",
+    "source": "commonsT4",
+    "file": "island.jpg",
+    "author": "Hao Tian22",
+    "title": "UIC 1st phrase campus, T4 building, 2023.jpg",
+    "date": "2023-09-13",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/UIC_1st_phrase_campus%2C_T4_building%2C_2023.jpg/1280px-UIC_1st_phrase_campus%2C_T4_building%2C_2023.jpg",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "feb519d206d0aedc2eafe1805fc85cfdd0df35cc87f20ef5b42bbbb9c1ea5394",
+    "start": [
+      280.3,
+      -88.7,
+      2.34,
+      -0.35,
+      0.091,
+      563.0
+    ],
+    "prior": [
+      9.0,
+      22.0,
+      26.0,
+      10,
+      25,
+      0.06
+    ],
+    "view": [
+      279.758,
+      -90.152,
+      1.964,
+      261.866,
+      -17.317,
+      10.519,
+      59.151
+    ],
+    "anchors": [
+      [
+        [
+          238.67,
+          -48.96,
+          23.26
+        ],
+        [
+          91,
+          109
+        ],
+        "Tower top"
+      ],
+      [
+        [
+          238.67,
+          -48.96,
+          6.3
+        ],
+        [
+          91,
+          302
+        ],
+        "Tower bottom"
+      ],
+      [
+        [
+          239.65,
+          -47.49,
+          0.33
+        ],
+        [
+          85,
+          385
+        ],
+        "Wall return"
+      ],
+      [
+        [
+          269.838,
+          -11.935,
+          22.3
+        ],
+        [
+          436,
+          197
+        ],
+        "Tiled corner top"
+      ],
+      [
+        [
+          269.838,
+          -11.935,
+          6.35
+        ],
+        [
+          436,
+          321
+        ],
+        "Tiled corner bottom"
+      ],
+      [
+        [
+          290.52,
+          13.41,
+          22.26
+        ],
+        [
+          555,
+          226
+        ],
+        "Balcony end"
+      ],
+      [
+        [
+          271.76,
+          -64.91,
+          4.62
+        ],
+        [
+          378,
+          312
+        ],
+        "Stone top"
+      ],
+      [
+        [
+          271.76,
+          -64.91,
+          0.94
+        ],
+        [
+          378,
+          388
+        ],
+        "Stone bottom"
+      ],
+      [
+        [
+          280.01,
+          -85.51,
+          0.71
+        ],
+        [
+          543,
+          492
+        ],
+        "Path end"
+      ]
+    ]
+  },
+  "gallery": {
+    "en": "Cultural cluster",
+    "zh": "文化创意群落",
+    "source": "commonsCC",
+    "file": "gallery.jpg",
+    "author": "Hao Tian22",
+    "title": "UIC 1st phrase campus, CC block, 2023.jpg",
+    "date": "2023-11-04",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/UIC_1st_phrase_campus%2C_CC_block%2C_2023.jpg/1280px-UIC_1st_phrase_campus%2C_CC_block%2C_2023.jpg",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "97d5fea35a31c6832108614ab23e81703220c4d71274ef98e43a2fc77eb5cad3",
+    "start": [
+      191.0,
+      -104.0,
+      5.72,
+      1.93,
+      0.198,
+      632.0
+    ],
+    "prior": [
+      1.0,
+      1.0,
+      17.0,
+      10,
+      10,
+      0.022
+    ],
+    "view": [
+      171.231,
+      -128.375,
+      4.997,
+      242.903,
+      -150.466,
+      22.983,
+      59.797
+    ],
+    "anchors": [
+      [
+        [
+          318.031,
+          -135.868,
+          20.21
+        ],
+        [
+          242,
+          359
+        ],
+        "Glass east top"
+      ],
+      [
+        [
+          318.031,
+          -135.868,
+          8.09
+        ],
+        [
+          242,
+          398
+        ],
+        "Glass east bottom"
+      ],
+      [
+        [
+          299.802,
+          -156.27,
+          20.21
+        ],
+        [
+          336,
+          357
+        ],
+        "Glass west top"
+      ],
+      [
+        [
+          299.802,
+          -156.27,
+          8.09
+        ],
+        [
+          336,
+          398
+        ],
+        "Glass west bottom"
+      ],
+      [
+        [
+          266,
+          -151.56,
+          20.55
+        ],
+        [
+          390,
+          316
+        ],
+        "Curved upper balcony"
+      ],
+      [
+        [
+          242.74,
+          -178.3,
+          20.5
+        ],
+        [
+          550,
+          307
+        ],
+        "CC corner top"
+      ],
+      [
+        [
+          242.74,
+          -178.3,
+          4.11
+        ],
+        [
+          550,
+          402
+        ],
+        "CC corner bottom"
+      ],
+      [
+        [
+          217.61,
+          -169.1,
+          12.07
+        ],
+        [
+          607,
+          306
+        ],
+        "Theatre top"
+      ],
+      [
+        [
+          217.61,
+          -169.1,
+          5.56
+        ],
+        [
+          607,
+          367
+        ],
+        "Theatre bottom"
+      ],
+      [
+        [
+          294.97,
+          -99.67,
+          0.71
+        ],
+        [
+          81,
+          441
+        ],
+        "Boardwalk"
+      ],
+      [
+        [
+          315.99,
+          -125.43,
+          0.71
+        ],
+        [
+          241,
+          441
+        ],
+        "Landing"
+      ],
+      [
+        [
+          305.48,
+          -112.55,
+          2.085
+        ],
+        [
+          164,
+          433
+        ],
+        "Crest"
+      ]
+    ]
+  },
+  "gate": {
+    "en": "South gate",
+    "zh": "南二门",
+    "source": "commonsGate",
+    "file": "gate.jpg",
+    "author": "Yumeto",
+    "title": "20250916 Beishi Xianggang Jinhui Daxue.jpg",
+    "date": "2025-09-16",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20250916_Beishi_Xianggang_Jinhui_Daxue.jpg/1280px-20250916_Beishi_Xianggang_Jinhui_Daxue.jpg",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "60548690176b16b81f5467f3ed8175e0f04bca93f9ff0917c1a5526c12120b76",
+    "start": [
+      75.0,
+      -270.0,
+      2.18,
+      0.675,
+      0.23,
+      598.0
+    ],
+    "prior": [
+      2.0,
+      2.0,
+      12.0,
+      15,
+      10,
+      0.109
+    ],
+    "view": [
+      80.603,
+      -273.367,
+      2.727,
+      117.838,
+      -208.263,
+      16.13,
+      59.684
+    ],
+    "anchors": [
+      [
+        [
+          78.099,
+          -241.294,
+          2.145
+        ],
+        [
+          34,
+          392
+        ],
+        "Sign left top"
+      ],
+      [
+        [
+          78.099,
+          -241.294,
+          0.19
+        ],
+        [
+          34,
+          429
+        ],
+        "Sign left bottom"
+      ],
+      [
+        [
+          84.538,
+          -247.292,
+          2.145
+        ],
+        [
+          183,
+          389
+        ],
+        "Sign right top"
+      ],
+      [
+        [
+          84.538,
+          -247.292,
+          0.19
+        ],
+        [
+          183,
+          433
+        ],
+        "Sign right bottom"
+      ],
+      [
+        [
+          100.983,
+          -188.675,
+          23.006
+        ],
+        [
+          241,
+          250
+        ],
+        "Sports rim top"
+      ],
+      [
+        [
+          100.983,
+          -188.675,
+          17.586
+        ],
+        [
+          241,
+          289
+        ],
+        "Sports rim bottom"
+      ],
+      [
+        [
+          112.586,
+          -247.267,
+          19.156
+        ],
+        [
+          568,
+          173
+        ],
+        "Hall rim top"
+      ],
+      [
+        [
+          112.586,
+          -247.267,
+          14.235
+        ],
+        [
+          568,
+          232
+        ],
+        "Hall rim bottom"
+      ],
+      [
+        [
+          133.4,
+          -142.8,
+          21.865
+        ],
+        [
+          339,
+          294
+        ],
+        "T1 corner"
+      ],
+      [
+        [
+          148.873,
+          -170.36,
+          18.625
+        ],
+        [
+          405,
+          327
+        ],
+        "Flag"
+      ]
+    ]
+  },
+  "dusk": {
+    "en": "Library at dusk",
+    "zh": "暮色中的学习资源中心",
+    "source": "commonsDusk",
+    "file": "dusk.jpg",
+    "author": "Hao Tian22",
+    "title": "UIC 1st phrase campus, LRC building, 2023.jpg",
+    "date": "2023-10-10",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/UIC_1st_phrase_campus%2C_LRC_building%2C_2023.jpg/1280px-UIC_1st_phrase_campus%2C_LRC_building%2C_2023.jpg",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "465bb5315a856ea39d426c564fbe4bad0f7bd4b051100b56fff0d720d4b2674a",
+    "mood": 2,
+    "start": [
+      301.85,
+      -112.36,
+      3.79,
+      -1.48,
+      0.028,
+      486.0
+    ],
+    "prior": [
+      14.0,
+      16.0,
+      16.0,
+      13,
+      9,
+      0.06
+    ],
+    "anchors": [
+      [
+        [
+          184.33,
+          -90.82,
+          23.85
+        ],
+        [
+          452,
+          218
+        ],
+        "Glazed cube left roof corner"
+      ],
+      [
+        [
+          199.98,
+          -51.06,
+          23.85
+        ],
+        [
+          643,
+          211
+        ],
+        "Glazed cube right roof corner"
+      ],
+      [
+        [
+          183.7,
+          -89.5,
+          10.72
+        ],
+        [
+          453,
+          266
+        ],
+        "Upper glazing left foot"
+      ],
+      [
+        [
+          198.7,
+          -51.7,
+          10.72
+        ],
+        [
+          640,
+          261
+        ],
+        "Upper glazing right foot"
+      ],
+      [
+        [
+          210.7,
+          -55.2,
+          9.93
+        ],
+        [
+          670,
+          258
+        ],
+        "Reading balcony end"
+      ],
+      [
+        [
+          199.0,
+          -44.7,
+          5.14
+        ],
+        [
+          712,
+          296
+        ],
+        "Lower terrace right end"
+      ],
+      [
+        [
+          184.0,
+          -80.0,
+          0.2
+        ],
+        [
+          481,
+          323
+        ],
+        "Lake edge wall"
+      ],
+      [
+        [
+          133.4,
+          -142.8,
+          21.6
+        ],
+        [
+          258,
+          226
+        ],
+        "T1 screen"
+      ],
+      [
+        [
+          132.4,
+          -127.7,
+          21.6
+        ],
+        [
+          311,
+          234
+        ],
+        "T1 gallery corner"
+      ],
+      [
+        [
+          95.0,
+          -112.5,
+          21.6
+        ],
+        [
+          354,
+          241
+        ],
+        "T2 screen"
+      ],
+      [
+        [
+          188.07,
+          -34.9,
+          22.05
+        ],
+        [
+          699,
+          221
+        ],
+        "T5 roof behind library"
+      ],
+      [
+        [
+          163.2,
+          -138.8,
+          8.937
+        ],
+        [
+          258,
+          254
+        ],
+        "Pavilion far end"
+      ],
+      [
+        [
+          243.0,
+          -141.0,
+          4.23
+        ],
+        [
+          90,
+          279
+        ],
+        "Shop roof lip"
+      ]
+    ],
+    "view": [
+      301.82,
+      -112.296,
+      3.79,
+      226.945,
+      -107.975,
+      4.707,
+      58.194
+    ]
+  }
+}

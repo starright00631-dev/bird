@@ -6,6 +6,8 @@
   "type": "module",
   "scripts": {
     "build": "esbuild app.js --bundle --platform=browser --format=iife --target=es2020 --minify --outfile=dist/viewer.bundle.js",
+    "build:atlas": "esbuild atlas/main.js --bundle --platform=browser --format=iife --target=es2020 --minify --outfile=dist/atlas.js",
+    "build:sightlines": "esbuild atlas/sightlines.js --bundle --platform=browser --format=iife --target=es2020 --minify --outfile=dist/sightlines.js",
     "check": "node --check app.js"
   },
   "dependencies": {

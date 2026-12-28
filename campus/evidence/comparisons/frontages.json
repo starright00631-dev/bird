@@ -1,0 +1,96 @@
+{
+  "T4_island": {
+    "site": "T4",
+    "photo": "island",
+    "source": "commonsT4",
+    "rows_top_down": [
+      [
+        [
+          202,
+          288
+        ],
+        [
+          706,
+          377
+        ]
+      ],
+      [
+        [
+          191,
+          346
+        ],
+        [
+          707,
+          421
+        ]
+      ],
+      [
+        [
+          188,
+          409
+        ],
+        [
+          709,
+          463
+        ]
+      ],
+      [
+        [
+          186,
+          474
+        ],
+        [
+          710,
+          508
+        ]
+      ]
+    ],
+    "expected_dips": [
+      66,
+      67,
+      67,
+      67
+    ],
+    "distance": 5,
+    "prominence": 14,
+    "lights": 67,
+    "margin_left": 2.16,
+    "margin_right": 1.61,
+    "headers_top_down": [
+      [
+        [
+          0,
+          42,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          15,
+          15
+        ],
+        [
+          51,
+          67,
+          51
+        ]
+      ],
+      [
+        [
+          33,
+          67,
+          33
+        ]
+      ],
+      [
+        [
+          0,
+          26,
+          26
+        ]
+      ]
+    ],
+    "limits": "Four hand-selected scan lines along the southeast facade. Local brightness minima can include operable lights, reflections or shadows and can miss edge divisions. The 67 visual modules per band and the folded header positions are estimates. Other elevations are not counted here."
+  }
+}
