@@ -1,0 +1,47 @@
+{
+  "license": "CC0-1.0",
+  "provider": "Poly Haven",
+  "terms": "https://polyhaven.com/license",
+  "files": {
+    "brown_planks_08_diff_1k.jpg": {
+      "source": "https://polyhaven.com/a/brown_planks_08",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_08/brown_planks_08_diff_1k.jpg",
+      "sha256": "27dda6ed0d22e441524f6e1a617f473a62173e493ed2b31a9bc1279dc5888d4c"
+    },
+    "clean_asphalt_diff_1k.jpg": {
+      "source": "https://polyhaven.com/a/clean_asphalt",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_diff_1k.jpg",
+      "sha256": "ddf9224e9cfa3eb2998d9097e4cd34bd3630c85e0e6798e5a0a000415a684083"
+    },
+    "cloud_layers.jpg": {
+      "source": "https://polyhaven.com/a/cloud_layers",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/cloud_layers.jpg",
+      "sha256": "7639f6771929629846606716cfdc09eea767b7cc339f39d201021bfc312158de"
+    },
+    "concrete_wall_007_diff_1k.jpg": {
+      "source": "https://polyhaven.com/a/concrete_wall_007",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_007/concrete_wall_007_diff_1k.jpg",
+      "sha256": "1a5ff668a66e147d9fb795d8407ca67a144a1ca010779a5b8386137a4917a086"
+    },
+    "island_tree_01_leaves_alpha_1k.jpg": {
+      "source": "https://polyhaven.com/a/island_tree_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_01/island_tree_01_leaves_alpha_1k.jpg",
+      "sha256": "554272801b722756a02a32530ea12bae1a2a46fb72c1d294cd2751817ae5ea95"
+    },
+    "island_tree_01_leaves_diff_1k.jpg": {
+      "source": "https://polyhaven.com/a/island_tree_01",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_01/island_tree_01_leaves_diff_1k.jpg",
+      "sha256": "f56d762a1507754752abf164cc12acbc1e87ce87fa609ac44b98a1b0037c89d8"
+    },
+    "leafy_grass_diff_1k.jpg": {
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+      "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a"
+    },
+    "pavement_04_diff_1k.jpg": {
+      "source": "https://polyhaven.com/a/pavement_04",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_04/pavement_04_diff_1k.jpg",
+      "sha256": "b523617cd1add687f12caac776c29ef7bf943fa1b70bcc1adaab20e4277ca0da"
+    }
+  }
+}

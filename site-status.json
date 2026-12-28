@@ -1,0 +1,39 @@
+{
+  "project": "BNBU campus model",
+  "version": "bnbu-exterior-1",
+  "viewer": "Offline 3D exterior and patrol records",
+  "model": {
+    "file": "BNBU_Exterior.glb",
+    "bytes": 65504992,
+    "sha256": "65f33b3a6df723ae0f7d05efebe12167cbd37ceec519f87e866dd7823d1cd993",
+    "nodes": 2608,
+    "instances": 416848
+  },
+  "coverage": {
+    "legacy": 41,
+    "sites": 61,
+    "measuredPanes": 0,
+    "status": {
+      "design": 2,
+      "developing": 9,
+      "inferred": 2,
+      "mapped": 48
+    }
+  },
+  "research": {
+    "path": "research.html",
+    "version": "v89",
+    "model_mesh_count": 535,
+    "gis_features": 49,
+    "sha256": "e39fe16ad8adf5b64b03fcde534c6f320448677943aa308d377c10586fc52188"
+  },
+  "source_offline_html_sha256": "4e5f56936ed30370aeb607be303c4912a6ac46e77d55d70df93646b04cb8552c",
+  "site_index_html_sha256": "4e5f56936ed30370aeb607be303c4912a6ac46e77d55d70df93646b04cb8552c",
+  "source_commit": "a0c47861b7454bde4690770baad65bd27ee05d7c",
+  "legacy_routes": [
+    "campus/viewer.html",
+    "campus/index.html",
+    "viewer.html"
+  ],
+  "url": "https://starright00631-dev.github.io/bird/"
+}
